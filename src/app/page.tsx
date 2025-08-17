@@ -11,7 +11,7 @@ export default function Home() {
       <HeroSection />
       <section className="relative py-16 sm:py-20 lg:py-24">
         <div className="max-w-3xl">
-          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-semibold tracking-tight">Latest Highlights</h2>
+          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-semibold tracking-tight">🚀 Latest Highlights</h2>
           <p className="mt-4 text-base sm:text-lg text-foreground/70">
             Stay on top of AI news, deep-dive tutorials, and practical automation tools.
           </p>
